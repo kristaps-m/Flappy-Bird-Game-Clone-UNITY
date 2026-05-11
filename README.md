@@ -1,14 +1,14 @@
-\# Simple Flappy Bird game clone
+# Simple Flappy Bird game clone
 
-\### Game created using - Unity game engine.
-
-
-
-\### Game created following tutorial
+### Game created using - Unity game engine.
 
 
 
-\### YouTube channel: "Game Maker's Toolkit"
+### Game created following tutorial
 
-\### source: \[https://www.youtube.com/watch?v=XtQMytORBmM](https://www.youtube.com/watch?v=XtQMytORBmM)
+
+
+### YouTube channel: "Game Maker's Toolkit"
+
+### source: [https://www.youtube.com/watch?v=XtQMytORBmM](https://www.youtube.com/watch?v=XtQMytORBmM)
 
